@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Sriram Venkatesan — freelance video editor specializing in high-retention podcasts, long-form conversation edits and short-form reels.">
+  <title>Sriram Venkatesan — Video Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090909;--panel:#111;--panel2:#171717;--text:#f5f3ef;--muted:#a6a19a;--orange:#ff6a24;--line:#292929}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font:700 17px "Space Grotesk",sans-serif;letter-spacing:-.5px}.brand span{color:var(--orange)}
+    .navlinks{display:flex;gap:28px;color:#c7c2bb;font-size:13px}.navlinks a:hover{color:var(--orange)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:8px;padding:8px 11px}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:45px;padding:76px 0 84px}
+    .eyebrow{color:var(--orange);font-size:12px;letter-spacing:2.5px;text-transform:uppercase;font-weight:700}
+    h1,h2,h3,p{margin-top:0}h1{font:700 clamp(48px,7vw,88px)/.98 "Space Grotesk",sans-serif;letter-spacing:-5px;margin:22px 0}
+    h1 em{font-style:normal;color:var(--orange)}.hero p{max-width:570px;color:#b7b2ab;font-size:16px;line-height:1.8}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:7px;font-weight:700;font-size:13px;border:1px solid var(--line);transition:.2s}
+    .btn.primary{background:var(--orange);border-color:var(--orange);color:#111}.btn:hover{transform:translateY(-2px)}.btn.secondary:hover{border-color:var(--orange)}
+    .hero-card{position:relative;min-height:390px;border:1px solid #303030;border-radius:14px;background:radial-gradient(circle at 70% 25%,#3b1b10 0,transparent 35%),linear-gradient(145deg,#1c1b1a,#0d0d0d 70%);overflow:hidden;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
+    .hero-card:after{content:"SV";position:absolute;font:700 clamp(160px,24vw,270px)/1 "Space Grotesk";letter-spacing:-22px;color:rgba(255,106,36,.10);right:-10px;bottom:45px}
+    .card-top,.card-bottom{position:relative;z-index:1;display:flex;justify-content:space-between;gap:15px;color:#c7c0b8;font-size:11px;text-transform:uppercase;letter-spacing:1.5px}
+    .playmark{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;background:var(--orange);color:#111;font-size:22px;margin:auto;position:relative;z-index:1;box-shadow:0 0 50px #ff6a2444}
+    .hero-card strong{font:600 24px "Space Grotesk";display:block;color:#fff}.hero-card small{color:#aaa}
+    .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);padding:23px 0;margin-bottom:100px}
+    .stat{padding:0 25px;border-right:1px solid var(--line)}.stat:first-child{padding-left:0}.stat:last-child{border:0}.stat b{font:600 19px "Space Grotesk";display:block}.stat span{font-size:12px;color:var(--muted)}
+    section{padding:0 0 105px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}
+    h2{font:700 clamp(34px,5vw,52px)/1.05 "Space Grotesk";letter-spacing:-2px;margin:10px 0 0}.section-head p{max-width:360px;color:var(--muted);font-size:13px;margin:0}
+    .work-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:18px}.work-card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel)}
+    .work-visual{min-height:270px;background:linear-gradient(135deg,#2b160e,#111 65%);display:flex;align-items:center;justify-content:center;position:relative;padding:25px}
+    .work-card:nth-child(2) .work-visual{background:linear-gradient(135deg,#242424,#101010 70%)}
+    .work-card:nth-child(3) .work-visual{background:linear-gradient(135deg,#1c1b2c,#101010 70%)}
+    .visual-title{text-align:center;font:700 clamp(30px,5vw,56px)/.95 "Space Grotesk";letter-spacing:-2px;text-transform:uppercase}
+    .visual-title span{color:var(--orange)}.visual-note{position:absolute;left:18px;bottom:15px;color:#aaa;font-size:10px;letter-spacing:1.4px;text-transform:uppercase}
+    .work-info{padding:20px 22px;display:flex;justify-content:space-between;gap:15px;align-items:center}.work-info h3{font:600 18px "Space Grotesk";margin:0 0 4px}.work-info p{font-size:12px;color:var(--muted);margin:0}.tag{font-size:10px;color:var(--orange);border:1px solid #65341e;padding:6px 9px;border-radius:20px;white-space:nowrap}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{padding:25px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(145deg,#141414,#0d0d0d)}.number{font:600 12px "Space Grotesk";color:var(--orange)}.service h3{font:600 19px "Space Grotesk";margin:28px 0 8px}.service p{color:var(--muted);font-size:13px;margin:0}
+    .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}.about-box{border:1px solid var(--line);border-radius:12px;padding:25px;background:var(--panel)}.about-box .big{font:700 52px "Space Grotesk";color:var(--orange);line-height:1}
+    .about-copy{color:#bbb5ad;font-size:15px;line-height:1.9}.software{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.software span{border:1px solid #333;border-radius:6px;padding:8px 12px;font-size:11px;color:#ddd}
+    .contact{padding:55px;border-radius:15px;background:radial-gradient(circle at 90% 10%,#4a2112 0,transparent 35%),#151515;border:1px solid #34302d;display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .contact h2{max-width:600px}.contact p{color:var(--muted);margin:15px 0 0}.contact-actions{display:flex;flex-direction:column;gap:10px;min-width:180px}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:#827d76;font-size:11px;display:flex;justify-content:space-between;gap:15px}
+    .social{display:flex;gap:17px}.social a:hover{color:var(--orange)}
+    @media(max-width:760px){.wrap{width:min(100% - 32px,560px)}.navlinks{display:none;position:absolute;top:68px;left:16px;right:16px;background:#151515;border:1px solid var(--line);border-radius:10px;padding:18px;flex-direction:column;gap:15px;z-index:5}.navlinks.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;padding:65px 0 60px;gap:28px;min-height:auto}.hero-card{min-height:280px}h1{letter-spacing:-3px}.stats{margin-bottom:75px}.stat{padding:0 12px}.stat b{font-size:15px}.stat span{font-size:10px}.section-head{display:block}.section-head p{margin-top:15px}.work-grid{grid-template-columns:1fr}.work-visual{min-height:220px}.services{grid-template-columns:1fr}.service h3{margin-top:17px}.about{grid-template-columns:1fr;gap:20px}.contact{padding:30px;display:block}.contact-actions{margin-top:25px}.contact-actions .btn{width:100%}footer{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#home">SRIRAM<span>.</span></a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Toggle navigation">MENU</button>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero" id="home">
+        <div>
+          <div class="eyebrow">Freelance video editor · Thuraiyur, India</div>
+          <h1>Make every<br>second <em>count.</em></h1>
+          <p>I’m Sriram Venkatesan, a freelance video editor helping creators and brands turn raw recordings into engaging stories. From high-retention podcast edits to punchy short-form reels, I focus on pacing, clean audio and dynamic captions that keep viewers watching.</p>
+          <div class="actions">
+            <a class="btn primary" href="#work">Explore my work ↗</a>
+            <a class="btn secondary" href="https://wa.me/917845979177" target="_blank" rel="noopener">Let's work together</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="card-top"><span>Editing / Storytelling</span><span>Portfolio 2026</span></div>
+          <div class="playmark">▶</div>
+          <div class="card-bottom"><div><strong>SRIRAM<br>VENKATESAN</strong><small>Video editor & visual storyteller</small></div><span>01 — 04</span></div>
+        </div>
+      </section>
+
+      <div class="stats">
+        <div class="stat"><b>Short-form</b><span>Reels & YouTube Shorts</span></div>
+        <div class="stat"><b>Long-form</b><span>Podcasts & conversations</span></div>
+        <div class="stat"><b>Post-production</b><span>Pacing · Audio · Captions</span></div>
+      </div>
+
+      <section id="work">
+        <div class="section-head">
+          <div><div class="eyebrow">Selected projects</div><h2>Work that speaks.</h2></div>
+          <p>A selection of editing styles and formats. Replace the sample cards with your strongest finished projects as you add them.</p>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <a href="https://www.instagram.com/reel/DfRG9meSOJF/?vrfl=a3ZuMTd5aGswYXk1" target="_blank" rel="noopener">
+              <div class="work-visual"><div class="visual-title">Short-form<br><span>storytelling</span></div><div class="visual-note">Featured Instagram edit · Click to watch ↗</div></div>
+              <div class="work-info"><div><h3>Featured Reel</h3><p>Short-form video edit</p></div><span class="tag">Instagram Reel</span></div>
+            </a>
+          </article>
+          <article class="work-card">
+            <div class="work-visual"><div class="visual-title">Podcast<br><span>cuts</span></div><div class="visual-note">Add your podcast sample</div></div>
+            <div class="work-info"><div><h3>Podcast Editing</h3><p>Conversation-led storytelling</p></div><span class="tag">Long-form</span></div>
+          </article>
+          <article class="work-card">
+            <div class="work-visual"><div class="visual-title">Cinematic<br><span>visuals</span></div><div class="visual-note">Add your cinematic edit</div></div>
+            <div class="work-info"><div><h3>Cinematic Edits</h3><p>Rhythm, mood and visual flow</p></div><span class="tag">Creative</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="services">
+        <div class="section-head"><div><div class="eyebrow">What I do</div><h2>Editing services.</h2></div><p>Thoughtful post-production built around your content, audience and platform.</p></div>
+        <div class="services">
+          <div class="service"><div class="number">01 / SHORT-FORM</div><h3>Reels & Shorts</h3><p>Fast-paced edits, engaging hooks, dynamic captions, sound design and platform-ready delivery.</p></div>
+          <div class="service"><div class="number">02 / LONG-FORM</div><h3>Podcast Editing</h3><p>Clean conversation cuts, tighter pacing, audio cleanup and visual polish that keeps the story moving.</p></div>
+          <div class="service"><div class="number">03 / CREATIVE</div><h3>Cinematic Edits</h3><p>Music-led sequences, transitions, motion graphics and detail-focused finishing.</p></div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="section-head"><div><div class="eyebrow">A little about me</div><h2>Story first. Edit second.</h2></div></div>
+        <div class="about">
+          <div class="about-box"><div class="big">SV.</div><p style="color:#aaa;margin:16px 0 0">Freelance Video Editor<br>Based in Thuraiyur, India</p></div>
+          <div>
+            <p class="about-copy">I’m a freelance video editor specializing in high-retention podcast editing, long-form conversation cuts and engaging short-form reels and shorts. With a sharp focus on pacing, clean audio and dynamic captioning, I help creators and brands turn hours of raw recordings into tight, engaging stories that grow audiences.</p>
+            <div class="eyebrow">Tools I work with</div>
+            <div class="software"><span>Adobe After Effects</span><span>Adobe Premiere Pro</span><span>DaVinci Resolve</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="contact">
+          <div><div class="eyebrow">Have a project in mind?</div><h2>Let's make something people remember.</h2><p>Tell me about your content and what you want to create.</p></div>
+          <div class="contact-actions">
+            <a class="btn primary" href="https://wa.me/917845979177" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+            <a class="btn secondary" href="mailto:sriramvenkatesan33@gmail.com">Send an email ↗</a>
+            <a class="btn secondary" href="https://www.instagram.com/itz_txm__?dlrf=djlubHJkbmpnNmpq" target="_blank" rel="noopener">Instagram ↗</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span id="year"></span> Sriram Venkatesan. All rights reserved.</span>
+    <div class="social"><a href="https://www.instagram.com/itz_txm__?dlrf=djlubHJkbmpnNmpq" target="_blank" rel="noopener">Instagram</a><a href="mailto:sriramvenkatesan33@gmail.com">Email</a></div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('menu').addEventListener('click', () => document.getElementById('navlinks').classList.toggle('open'));
+    document.querySelectorAll('#navlinks a').forEach(link => link.addEventListener('click', () => document.getElementById('navlinks').classList.remove('open')));
+  </script>
+</body>
+</html>
